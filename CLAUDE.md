@@ -60,6 +60,23 @@ en inventer d'autres.
 
 Exception : octobre 2026 avait sakura comme mot de passe (ouverture).
 
+## Soirées et événements : toujours annoncés à l'avance
+
+Demande de Rayane (13 décembre 2026) : un vrai bar n'annonce jamais sa soirée le jour même.
+
+- Chaque soirée a un **post d'annonce au moins 4 jours avant** (en début de semaine pour
+  une soirée du samedi, ou la semaine d'avant). Ce post donne la date en entier
+  (« Samedi 19 décembre dès 21h »), jamais « ce soir ».
+- Le jour même, on peut faire un **rappel** (« C'est ce soir… ») en plus, mais jamais
+  comme seule annonce. Le rappel peut être un autre post de la semaine (un cocktail lié
+  à la soirée, par exemple) avec la soirée rappelée dans la légende.
+- Les autres posts de la semaine peuvent aussi glisser une ligne sur la soirée à venir.
+- Une soirée de la semaine suivante (surtout en début de semaine ou un jour férié comme
+  le 31 décembre) s'annonce dès la semaine d'avant : prévoir un post de plus s'il faut.
+- **Programme du mois** : au début de chaque mois, un post annonce toutes les soirées du
+  mois (dates + noms). Il sort la semaine du premier mardi, en plus du mot de passe et
+  du cocktail du mois.
+
 ## Identité visuelle des posts (format 1080 × 1350)
 
 Inspiration : les affiches d'événements du compte speakeasy_albi (titres massifs
